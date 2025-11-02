@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+pymongo
+python-dotenv
+streamlit
+pymongo
+pandas
+requests
+python-dotenv
+plotly
+tensorflow
